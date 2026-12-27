@@ -159,3 +159,29 @@
     update();
   });
 })();
+
+;(() => {
+  const covers = [...document.querySelectorAll('img[data-artwork-id="656611365"]')];
+  if (!covers.length) return;
+  let best = 0;
+  function tryCover(url, priority) {
+    const probe = new Image();
+    probe.referrerPolicy = 'no-referrer';
+    probe.onload = () => {
+      if (priority <= best || probe.naturalWidth < 80) return;
+      best = priority;
+      covers.forEach(img => { img.src = url; });
+    };
+    probe.src = url;
+  }
+  tryCover(covers[0].dataset.alternateCover, 1);
+  fetch('https://itunes.apple.com/lookup?id=656611365&country=jp', {referrerPolicy:'no-referrer'})
+    .then(response => response.json())
+    .then(({results}) => {
+      const track = results.find(t => t.trackId === 656611365);
+      if (!track?.artworkUrl100 || !track.trackName.includes('ヤンキー')) return;
+      const url = new URL(track.artworkUrl100);
+      if (url.protocol !== 'https:' || !url.hostname.endsWith('.mzstatic.com')) return;
+      tryCover(url.href.replace('100x100bb', '600x600bb'), 2);
+    }).catch(() => {});
+})();

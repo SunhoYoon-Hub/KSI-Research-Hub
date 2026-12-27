@@ -24,8 +24,8 @@ description: KSI 학생 연구의 진행, 동료평가, 개정과 Zenodo 공개�
 {% assign bulletin_highlights = site.data.bulletins | where: "featured", true %}
 <section class="bulletin-strip" aria-labelledby="bulletin-strip-title">
   <header class="bulletin-strip-heading">
-    <p>KSI Bulletin</p>
-    <h2 id="bulletin-strip-title">연구 소식</h2>
+    <p>KSI History</p>
+    <h2 id="bulletin-strip-title">주요 연혁</h2>
   </header>
   <div class="bulletin-strip-items">
     {% for item in bulletin_highlights limit:3 %}
@@ -44,7 +44,7 @@ description: KSI 학생 연구의 진행, 동료평가, 개정과 Zenodo 공개�
     {% endfor %}
   </div>
   <a class="bulletin-strip-all" href="{{ '/bulletin/' | relative_url }}">
-    <span>모든 소식 보기</span><b aria-hidden="true">→</b>
+    <span>전체 연혁 보기</span><b aria-hidden="true">→</b>
   </a>
 </section>
 

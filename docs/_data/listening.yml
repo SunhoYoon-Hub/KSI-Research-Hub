@@ -47,13 +47,13 @@
       music_url: "https://music.apple.com/kr/album/amortage-ep/1795827231"
 
 - id: "foundation-of-equality-education-of-greatness"
-  code: "Listening Record 03"
+  code: "Listening Record 02"
   title: "평등의 토대, 위대함의 교육"
   subtitle: "롤스와 니체의 관점에서 본 한국 중등교육의 모순"
   researcher: "Yoon, Sunho"
   research_url: "https://doi.org/10.5281/zenodo.23453266"
   stage: "v2.0 공개"
-  record_order: 3
+  record_order: 2
   publication_date: "2026-10-18"
   publication_label: "2026.10.18"
   albums:
@@ -130,13 +130,13 @@
       music_url: "https://music.apple.com/kr/album/ac1d-th1r57-ep/6818374399?l=en-GB"
 
 - id: glp1-obesity-treatment
-  code: "Listening Record 04"
+  code: "Listening Record 03"
   title: "GLP-1 수용체 작용체가 불러온 비만 치료의 변화 ver.1"
   subtitle: "GLP-1의 생리적 기능과 약리학적 비만 치료 전략"
   researcher: "Ho, Yejin"
   research_url: "https://doi.org/10.5281/zenodo.22538005"
   stage: "v1.0 공개"
-  record_order: 4
+  record_order: 3
   publication_date: "2026-09-06"
   publication_label: "2026.09.06"
   albums:
@@ -146,7 +146,9 @@
       year: "2013"
       format: "Track"
       initial: true
-      cover_url: "https://static.vocadb.net/img/Album/mainOrig/2094.jpg?v=16"
+      cover_url: "/assets/images/toma-track.svg"
+      artwork_id: 656611365
+      alternate_cover: "https://static.vocadb.net/img/Album/mainOrig/2094.jpg?v=16"
       platform: "Apple Music"
       music_url: "https://music.apple.com/jp/song/%E3%83%A4%E3%83%B3%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%82%A4-%E3%83%A4%E3%83%B3%E3%82%AD%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%AB/656611365"
 

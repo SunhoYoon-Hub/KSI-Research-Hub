@@ -54,7 +54,7 @@ extra_js: /assets/js/listening-carousel.js
           <span class="record-summary-empty"><b>Reserved</b><small>Listening space</small></span>
         {% else %}
           {% for album in record.albums %}
-            <img src="{{ album.cover_url }}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <img {% if album.artwork_id %}src="{{ album.cover_url | relative_url }}" data-artwork-id="{{ album.artwork_id }}" data-alternate-cover="{{ album.alternate_cover | escape }}"{% else %}src="{{ album.cover_url }}"{% endif %} alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">
           {% endfor %}
         {% endif %}
       </span>
@@ -94,7 +94,7 @@ extra_js: /assets/js/listening-carousel.js
             data-platform="{{ album_platform }}"
             aria-label="{{ album.artist }}의 {{ album.title }} 선택"
           >
-            <img src="{{ album.cover_url }}" alt="{{ album.title }} 표지" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+            <img {% if album.artwork_id %}src="{{ album.cover_url | relative_url }}" data-artwork-id="{{ album.artwork_id }}" data-alternate-cover="{{ album.alternate_cover | escape }}"{% else %}src="{{ album.cover_url }}"{% endif %} alt="{{ album.title }} 표지" loading="lazy" decoding="async" referrerpolicy="no-referrer">
           </button>
           {% endfor %}
         </div>
