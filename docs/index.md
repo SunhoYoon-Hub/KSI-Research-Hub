@@ -68,6 +68,11 @@ description: KSI 학생 연구의 진행, 동료평가, 개정과 Zenodo 공개�
 {% if drafting_projects.size > 0 %}    <button class="filter-button" type="button" data-project-filter="drafting">진행 연구</button>{% endif %}
   </div>
 
+  <aside class="class-inquiry-notice" aria-label="학급 탐구 안내">
+    <strong>2-2 학급특색활동 · 준비 중</strong>
+    <span>탐구 보고서는 작성자와 공개 범위를 확인한 뒤 이곳에 소개합니다.</span>
+    <a href="#affiliated">활동 안내 ↓</a>
+  </aside>
   <p class="filter-result" aria-live="polite"><span id="visible-project-count">{{ site.data.projects | size }}</span>개의 연구</p>
 
   <div class="project-grid" id="project-grid">
@@ -81,11 +86,7 @@ description: KSI 학생 연구의 진행, 동료평가, 개정과 Zenodo 공개�
       </div>
       <div class="project-title-group">
         <h3 aria-label="{{ project.title }}">
-          {% if project.card_title_lines %}
-            {% for title_line in project.card_title_lines %}<span>{{ title_line }}</span>{% endfor %}
-          {% else %}
-            {{ project.title }}
-          {% endif %}
+          {{ project.title | escape }}
         </h3>
         <p class="project-subtitle">{{ project.subtitle }}</p>
       </div>
