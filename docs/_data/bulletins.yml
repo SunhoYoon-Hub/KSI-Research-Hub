@@ -73,8 +73,8 @@
   kicker: "REFINEMENT"
   title: "질문 관측 패널 개선"
   summary: "선택한 질문의 설명창이 다른 연구와 연결선을 가리지 않도록 관측 패널의 위치와 표시 방식을 조정했습니다."
-  url: "/constellation/"
-  link_label: "질문 관측소 보기"
+  url: "/researchers/"
+  link_label: "연구자 보기"
 
 - date: "2026-09-19"
   date_label: "2026.09.19"
@@ -84,8 +84,8 @@
   title: "질문 관측소와 주제어 표본실 공개"
   summary: "연구 질문의 발전 경로를 별자리로 관측하고, 실제 연구 주제어를 한·영 표본과 교차 참조로 탐색하는 두 기록 공간을 열었습니다."
   featured: true
-  url: "/constellation/"
-  link_label: "질문 관측소 보기"
+  url: "/researchers/"
+  link_label: "연구자 보기"
 
 - date: "2026-09-19"
   date_label: "2026.09.19"
@@ -181,7 +181,7 @@
   kicker: "CONNECTED"
   title: "2026 Class 2-2 Research Hub 연결"
   summary: "KSI와 2026 Class 2-2 Research Community가 서로의 연구 허브와 Zenodo 기록으로 이동할 수 있도록 양방향 연결을 구축했습니다."
-  url: "/class-2-2/"
+  url: "/#affiliated"
   link_label: "2-2 Research Hub 보기"
 
 - date: "2026-09-07"

@@ -41,13 +41,7 @@ description: KSI Research Hub의 공개 연구자와 익명 연구자, 연구별
         </header>
 
         {% if researcher.id == "yoon-s" or researcher.id == "ho-yejin" %}
-        <a class="constellation-profile-link" href="{{ '/constellation/' | relative_url }}?researcher={{ researcher.id }}">
-          <span>
-            <small lang="en">Question Constellation</small>
-            <strong>질문의 별자리에서 연구 관계 보기</strong>
-          </span>
-          <i aria-hidden="true">↗</i>
-        </a>
+        
         {% endif %}
 
         <details class="researcher-work-record">
@@ -125,10 +119,7 @@ description: KSI Research Hub의 공개 연구자와 익명 연구자, 연구별
                 <span>별도 갈래</span>
                 <a href="https://doi.org/10.5281/zenodo.22718001">팬데믹의 사회적 문제: 혐오·낙인과 교육 격차 ↗</a>
               </div>
-              <a class="embedded-trajectory-link" href="{{ '/constellation/' | relative_url }}">
-                <span>질문의 별자리에서 전체 관계 보기</span>
-                <b aria-hidden="true">↗</b>
-              </a>
+              
             </section>
             {% endif %}
           </div>

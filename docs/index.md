@@ -13,7 +13,7 @@ description: KSI 학생 연구의 진행, 동료평가, 개정과 Zenodo 공개�
   <div class="intro-copy">
     <p class="eyebrow">Student Research Infrastructure · 2026</p>
     <h1 id="intro-title">연구의 과정과<br><em>공개된 성과</em>를 잇습니다.</h1>
-    <p class="lead">KSI 구성원의 연구 질문, 동료평가, 개정 기록과 Zenodo 영구 공개본을 한곳에서 탐색합니다.</p>
+    <p class="lead">KSI 구성원의 연구 질문, 동료평가, 개정 기록과 Zenodo 영구 공개본을 한곳에서 탐색합니다. <a href="#affiliated">2-2 학급 탐구 보기 ↓</a></p>
   </div>
   <dl class="overview" aria-label="연구 현황 요약">
     <div><dt>공개 연구</dt><dd>{{ published_projects | size }}</dd></div>
@@ -192,22 +192,23 @@ description: KSI 학생 연구의 진행, 동료평가, 개정과 Zenodo 공개�
 <section class="affiliated-project" id="affiliated" aria-labelledby="affiliated-title">
   <header class="section-heading">
     <div>
-      <p class="section-index">04 / Affiliated Project</p>
-      <h2 id="affiliated-title">연계 프로젝트</h2>
+      <p class="section-index">04 / Class Inquiry</p>
+      <h2 id="affiliated-title">2-2 학급특색활동</h2>
     </div>
-    <p>KSI의 연구 기록 방식을 공유하면서 각 공동체의 정체성과 운영 범위는 독립적으로 유지합니다.</p>
+    <p>생활 속에서 발견한 질문을 보고서로 발전시키고, 서로의 의견을 반영해 다듬습니다.</p>
   </header>
-  <a class="affiliated-card" href="{{ '/class-2-2/' | relative_url }}">
+  <a class="affiliated-card" href="https://zenodo.org/communities/2026-class-2-2-research/records">
     <div class="affiliated-logo">
       <img src="{{ '/assets/images/2026-class-2-2-logo.png' | relative_url }}" alt="2026 2-2 Research Community 로고">
     </div>
     <div class="affiliated-copy">
-      <p><span aria-hidden="true"></span>KSI 연계 독립 프로젝트 · 2026</p>
+      <p><span aria-hidden="true"></span>학급 탐구 기록 · 2026</p>
       <h3>2026 Class 2-2<br>Research Community</h3>
-      <small>현재 첫 연구 성과를 준비하고 있으며, 참여자 명단은 공개하지 않습니다.</small>
-      <b>2-2 Research Hub 열기 <span aria-hidden="true">↗</span></b>
+      <small>참여 방법은 학급 안에서 안내합니다. 참여자 명단은 공개하지 않으며, 보고서는 작성자의 동의와 공개 범위를 확인한 뒤 수록합니다.</small>
+      <b>Zenodo 학급 기록 보기 <span aria-hidden="true">↗</span></b>
     </div>
   </a>
+  <p><a href="https://zenodo.org/communities/2026-class-2-2-research/curation-policy">학급 탐구 참여·수록 기준 ↗</a></p>
 </section>
 
 <section class="process-section" id="process" aria-labelledby="process-title">
