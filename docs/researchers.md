@@ -93,7 +93,7 @@ description: KSI Research Hub의 공개 연구자와 익명 연구자, 연구별
                   <span class="section-index">Research Path</span>
                   <h3 id="yoon-trajectory-title">연구의 발전 경로</h3>
                 </div>
-                <p>경쟁과 서열의 비판에서 공정성 탐구를 거쳐 두 관점의 종합으로 이어집니다.</p>
+                <p>경쟁과 서열에 대한 비판에서 출발해 공정한 기회와 자기 형성의 관계를 탐구합니다.</p>
               </header>
               <ol class="embedded-trajectory-list">
                 <li>
@@ -102,23 +102,15 @@ description: KSI Research Hub의 공개 연구자와 익명 연구자, 연구별
                     <strong>낙타의 서열화와 르상티망</strong>
                   </a>
                 </li>
-                <li>
-                  <a href="{{ '/' | relative_url }}#rawls-theory-of-justice-reading">
-                    <span>02 · 롤스</span>
-                    <strong>롤스 『정의론』 독서 탐구</strong>
-                  </a>
-                </li>
+                
                 <li>
                   <a href="https://doi.org/10.5281/zenodo.22306643">
-                    <span>03 · 종합</span>
+                    <span>02 · 종합</span>
                     <strong>평등의 토대, 위대함의 교육</strong>
                   </a>
                 </li>
               </ol>
-              <div class="embedded-trajectory-branch">
-                <span>별도 갈래</span>
-                <a href="https://doi.org/10.5281/zenodo.22718001">팬데믹의 사회적 문제: 혐오·낙인과 교육 격차 ↗</a>
-              </div>
+              
               
             </section>
             {% endif %}

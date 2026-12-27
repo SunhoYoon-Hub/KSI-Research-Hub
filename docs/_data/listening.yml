@@ -46,18 +46,6 @@
       platform: "Apple Music"
       music_url: "https://music.apple.com/kr/album/amortage-ep/1795827231"
 
-- id: spacetime-study
-  code: "Listening Record 02"
-  title: "시·공간은 실재하는가"
-  subtitle: "과학과 철학, 두 시선에서 본 그 본질"
-  researcher: "Yoon, Sunho"
-  research_url: "https://doi.org/10.5281/zenodo.22270214"
-  stage: "v1.0 공개 → v2.0 준비"
-  record_order: 2
-  publication_date: "2026-09-03"
-  publication_label: "2026.09.03"
-  albums: []
-
 - id: "foundation-of-equality-education-of-greatness"
   code: "Listening Record 03"
   title: "평등의 토대, 위대함의 교육"
@@ -162,36 +150,3 @@
       platform: "Apple Music"
       music_url: "https://music.apple.com/jp/song/%E3%83%A4%E3%83%B3%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%82%A4-%E3%83%A4%E3%83%B3%E3%82%AD%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%AB/656611365"
 
-- id: pandemic-social-problems
-  code: "Listening Record 05"
-  title: "철학·교육학적 관점에서 본 팬데믹의 사회적 문제"
-  subtitle: "혐오·낙인과 교육 격차를 중심으로"
-  researcher: "Yoon, Sunho"
-  research_url: "https://doi.org/10.5281/zenodo.22718001"
-  stage: "v1.0 공개"
-  record_order: 5
-  publication_date: "2026-09-12"
-  publication_label: "2026.09.12"
-  albums:
-    - title: "May It Never Falter"
-      artist: "glaive"
-      year: "2024"
-      format: "Album"
-      initial: true
-      cover_url: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/f0/b2/a0f0b2a0-672e-07ae-f3ad-4655b84f5fcc/5034644139319.jpg/1200x1200bf-60.jpg"
-      platform: "Apple Music"
-      music_url: "https://music.apple.com/kr/album/may-it-never-falter/1771890672"
-    - title: "star"
-      artist: "2hollis"
-      year: "2025"
-      format: "Album"
-      cover_url: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/da/c0/3adac065-136d-d93c-edc8-fdfa4a744b7f/25UMGIM44740.rgb.jpg/1200x1200bf-60.jpg"
-      platform: "Apple Music"
-      music_url: "https://music.apple.com/kr/album/star/1803726233"
-    - title: "Trees (feat. zootzie & Chanel Rose)"
-      artist: "kurtains"
-      year: "2020"
-      format: "Single"
-      cover_url: "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b9/88/2f/b9882f07-b128-4884-cab1-34afd7432f4f/4062994986711_cover.jpg/316x316bb.webp"
-      platform: "Apple Music"
-      music_url: "https://music.apple.com/kr/album/trees-feat-zootzie-chanel-rose-single/1548508432"

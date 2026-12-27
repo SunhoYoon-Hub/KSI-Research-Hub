@@ -115,27 +115,6 @@
   url: "/researchers/"
   link_label: "연구자 기록 보기"
 
-- date: "2026-09-14"
-  date_label: "2026.09.14"
-  category: hub
-  category_label: "연구 연결"
-  kicker: "UPDATE"
-  title: "팬데믹 연구와 음악 기록 연결"
-  summary: "새로 공개된 팬데믹 연구를 메인 연구 성과와 연구자 기록에 반영하고, 해당 연구의 음악 기록 공간을 함께 연결했습니다."
-  url: "/listening/"
-  link_label: "음악 아카이브 보기"
-
-- date: "2026-09-12"
-  date_label: "2026.09.12"
-  category: release
-  category_label: "연구 공개"
-  kicker: "RELEASE"
-  title: "팬데믹의 사회적 문제 연구 v1.0 공개"
-  summary: "Yoon, Sunho의 「철학·교육학적 관점에서 본 팬데믹의 사회적 문제」를 Zenodo에 공개하고 KSI에 수록했습니다."
-  url: "https://doi.org/10.5281/zenodo.22718001"
-  link_label: "Zenodo 공개본"
-  external: true
-
 - date: "2026-09-10"
   date_label: "2026.09.10"
   category: design
@@ -194,16 +173,6 @@
   url: "/researchers/"
   link_label: "연구자 기록 보기"
 
-- date: "2026-09-07"
-  date_label: "2026.09.07"
-  category: archive
-  category_label: "질문 기록"
-  kicker: "NEW"
-  title: "미해결 질문 보관소 추가"
-  summary: "아직 결론에 도달하지 않았지만 다음 연구로 발전할 수 있는 질문을 메인 허브에 별도로 보관하기 시작했습니다."
-  url: "/#questions"
-  link_label: "미해결 질문 보기"
-
 - date: "2026-09-06"
   date_label: "2026.09.06"
   category: release
@@ -245,17 +214,6 @@
   summary: "학급 연구와 활동 산출물을 보존하기 위한 독립 커뮤니티를 만들고 소개·수록 정책·공식 로고를 정비했습니다."
   url: "https://zenodo.org/communities/2026-class-2-2-research/records"
   link_label: "Zenodo 2-2 기록"
-  external: true
-
-- date: "2026-09-03"
-  date_label: "2026.09.03"
-  category: release
-  category_label: "연구 공개"
-  kicker: "RELEASE"
-  title: "시·공간은 실재하는가 v1.0 공개"
-  summary: "Yoon, Sunho의 과학철학 연구 「시·공간은 실재하는가」를 Zenodo에 공개하고 KSI에 수록했습니다."
-  url: "https://doi.org/10.5281/zenodo.22270214"
-  link_label: "Zenodo 공개본"
   external: true
 
 - date: "2026-09-03"
